@@ -86,6 +86,7 @@ class BbcPodcastsAddon(AbstractRssAddon):
         url = self.API_BASE + "/" + "/".join(url.split("/")[2:])
         entries = list()
         seen_podcast_ids = set()
+        show_uncertain = str(self.addon.getSetting("show_uncertain")).lower() in ("true", "1")
         _data, _cookies = http_request(self.addon, url + url_param)
         _json = json.loads(_data)
 
@@ -117,6 +118,8 @@ class BbcPodcastsAddon(AbstractRssAddon):
 
             titles = _d.get("titles")
             if not podcast_id or not isinstance(titles, dict) or not titles.get("primary"):
+                continue
+            if not has_media and not show_uncertain:
                 continue
             if podcast_id in seen_podcast_ids:
                 continue

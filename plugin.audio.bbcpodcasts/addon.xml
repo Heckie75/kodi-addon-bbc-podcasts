@@ -28,6 +28,7 @@ v2.0.8 (2026-12-06)
 - Fixed BBC API pagination and malformed API items
 - Added 50-item pagination with previous/next controls
 - Removed All Podcasts menu
+- Added a setting to display uncertain entriesK
 
 v2.0.7 (2024-02-21)
 - Minor bugfix
@@ -53,12 +54,6 @@ v2.0.1 (2021-09-12)
 
 v2.0.0 (2021-08-14)
 - Changes after relaunch of BBC podcasts website
-
-v1.0.1 (2021-08-01)
-- migrated to new settings format
-
-v1.0.0 (2021-05-24)
-- Initial version
         </news>
         <assets>
             <icon>resources/assets/icon.png</icon>

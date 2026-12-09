@@ -47,6 +47,8 @@ The author of this addon is not responsible for the contents which are streamed 
 - Added 50-item pagination with previous/next controls
 - Removed All Podcasts menu
 - Restored uncertainty markers for entries with unavailable download URLs
+- Added a setting to hide or display uncertain entries marked with `˟`
+- Added help text for the uncertain entries setting
 
 ### 2.0.7 (2024-02-21)
 
